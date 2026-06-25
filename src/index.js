@@ -1,2 +1,5 @@
-import { createToDo, createProject } from "./data";
+import { createDefaultProject } from "./data";
+import { renderApp } from "./display";
 
+createDefaultProject();
+renderApp();
