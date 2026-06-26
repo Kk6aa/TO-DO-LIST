@@ -1,0 +1,89 @@
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    
+}
+
+.inprogress, 
+.completed {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px; 
+}
+
+.todocontainer {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.modal {
+    display: none;
+}
+
+.modal.active{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content{
+    background-color: #F2EAE0;
+    padding: 15px;
+    border-radius: 7px;
+    width: 400px;
+}
+
+.projectmodal {
+    display: none;
+}
+
+.projectmodal.active{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.projectcontentmodal{
+    background-color: #F2EAE0;
+    padding: 15px;
+    border-radius: 7px;
+    width: 400px;
+}
+
+.box {
+    margin: 20px;
+}
+
+input[type="text"],
+input[type="date"] {
+    border: none;
+    padding: 10px;
+    border-radius: 12px;
+    width: 100%;
+}
+
+.btn {
+    cursor: pointer;
+}
+
+/*# sourceMappingURL=main.css.map*/
