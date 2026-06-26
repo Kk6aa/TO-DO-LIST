@@ -11,7 +11,7 @@ export let projects = [];
     const getNotes = () => notes;
     const getid = () => id;
     const getcomplete = () => complete;
-    const setComplete = () => {complete = true};
+    const setComplete = (value) => {complete = value};
     const setPriority = (value) => priority = value;
     const setTitle = (value) => title = value;
     const setDesc = (value) => desc = value;
@@ -102,10 +102,10 @@ function findToDoById(id) {
 
 }
 
-export function setComplete(id) {
+export function setComplete(id, value) {
 
     const foundToDo = findToDoById(id);
-    foundToDo.setComplete();
+    foundToDo.setComplete(value);
     saveData();
 
 }

@@ -14,42 +14,105 @@
 
 
             </div>
-            <div class="addnewproject"> <strong>+</strong> New Project</div>
+            <div class="addnewproject btn"> <strong>+</strong> New Project</div>
         </div>
 
 
         <div class="content">
-            <div class="inprogress"></div>
+            <h1>In progress</h1>
 
-            <div class="completed"></div>
+            <div class="inprogress">
+            </div>
+            <h1>completed</h1>
+            <div class="completed">
+            </div>
 
             <div class="todotitle"></div>
-            <input type="checkbox" name="setcomplete" id="setcomplete">
 
             <div class="todocontent"></div>
 
-            <div class="newtodo">
-                <strong>+</strong>
+            <div class="newtodo btn">
+                <strong>+</strong> New Task
             </div>
 
         </div>
 
         <div class="modal">
 
-            <div class="modalcontent">
+            <div class="modal-content">
 
                 <form action="" class="todoform">
 
                     <header class="title">Add a new task</header>
 
+                    <div class="box">
+                        <label for="title">Title</label>
+                        <input type="text" name="title" id="title">
+                    </div>
 
+                    <div class="box">
+                        <label for="desc">Describtion</label>
+                        <input type="text" name="desc" id="desc">
+                    </div>
 
+                    <div class="box">
+                        <label for="dueDate">Due Date</label>
+                        <input type="date" name="dueDate" id="dueDate">
+                    </div>
+
+                    <div class="box">
+                        <fieldset>
+
+                            <legend>Priority</legend>
+
+                            <div class="radios">
+                                <input type="radio" name="Priority" id="low" value="low">
+                                <label for="low">Low</label>
+
+                                <input type="radio" name="Priority" id="medium" value="medium">
+                                <label for="medium">Medium</label>
+
+                                <input type="radio" name="Priority" id="high" value="high">
+                                <label for="high">High</label>
+                            </div>
+
+                        </fieldset>
+                    </div>
+
+                    <div class="box">
+                        <label for="notes">Notes</label>
+                        <input type="text" name="notes" id="notes">
+                    </div>
+
+                    <button class="addtask btn" type="button">Add Task</button>
                 </form>
 
             </div>
 
         </div>
 
+        <div class="projectmodal">
+
+            <div class="projectcontentmodal">
+
+                <form action="">
+                    <legend>Add the project's details</legend>
+
+                    <div class="box">
+                        <label for="projecttitle">Title</label>
+                        <input type="text" name="projecttitle" id="projecttitle">
+                    </div>
+
+                    <div class="box">
+                        <label for="projectdesc">Describtion</label>
+                        <input type="text" name="projectdesc" id="projectdesc">
+                    </div>
+                    <button type="button" class="formaddproject">Add Project</button>
+                </form>
+
+            </div>
+
+        </div>
     </div>
 </body>
 </html>

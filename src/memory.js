@@ -6,7 +6,27 @@ export function loadData() {
         return newItem;
 }
 
+function projectToPlainObject(project){
+          return {
+                title: project.getTitle(),
+                desc: project.getDesc(),
+                id: project.getid(),
+                toDo: project.getToDo().map(todo => ({
+                title: todo.getTitle(),
+                desc: todo.getDesc(),
+                dueDate: todo.getDueDate(),
+                priority: todo.getPriority(),
+                notes: todo.getNotes(),
+                id: todo.getid(),
+                complete: todo.getcomplete(),
+                }))
+}
+}
+
 
 export function saveData() {
-        localStorage.setItem("data", JSON.stringify(projects));
+
+        const plainProjects = projects.map(p => projectToPlainObject(p));
+        localStorage.setItem("data", JSON.stringify(plainProjects));
+
 }
